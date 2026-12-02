@@ -47,3 +47,17 @@ A seasonal event that switches on by itself every December:
 | Advent calendar | Daily wheel |
 |---|---|
 | <img src="media/advent.png" alt="Advent calendar"> | <img src="media/wheel.png" alt="Daily wheel"> |
+
+## Under the hood
+
+- **Phaser 4, TypeScript and Vite**, as a static build of under 1 MB
+- **Everything drawn in code**: characters, garments, machines and decor are vector drawings with live animation, such as customers' arms reaching for their bags
+- **Procedural audio**: every sound effect and music track is synthesized at runtime, with no audio files
+- **Performance work for low-end phones**: still drawings are baked into textures automatically, and draw calls are batched (for example, 160 to 46 per frame for the Christmas lights)
+- **Mobile-first input**: touch with multi-finger recovery, a sideways layout on upright phones, and any screen shape
+- **CrazyGames SDK**: rewarded and midgame ads, cloud saves and account sign-in
+- **Automated tests**: about 200 unit tests for the game rules, plus browser bots that play every mini-game by touch
+
+## Contact
+
+Made by **Hakan Mehmed**. Questions or job offers: reach out through my [GitHub profile](https://github.com/hakanihat).

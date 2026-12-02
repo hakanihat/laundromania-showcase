@@ -32,3 +32,18 @@ Desktop and mobile, mouse and touch. Solo project: design, code, art direction, 
 - Cloud saves with the player's CrazyGames account
 
 <p align="center"><img src="media/end-of-day.png" alt="End-of-day screen" width="760"></p>
+
+## Christmas update
+
+<p align="center"><img src="media/christmas-cover.png" alt="Christmas cover" width="760"></p>
+
+A seasonal event that switches on by itself every December:
+
+- A 24-door advent calendar with decorations, coupons and gold
+- A Christmas-only shop with festive decor, wallpapers and floors
+- Four new mini-games: gift wrapping, untangling fairy lights, stitching stockings and packing Santa's sleigh
+- Every regular and pet dressed for the season, festive laundry bags and a snowy menu
+
+| Advent calendar | Daily wheel |
+|---|---|
+| <img src="media/advent.png" alt="Advent calendar"> | <img src="media/wheel.png" alt="Daily wheel"> |
